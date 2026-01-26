@@ -887,8 +887,11 @@ class MainWindow(QtWidgets.QMainWindow):
         )
 
         self.status_left = QtWidgets.QLabel(self.tr("%s started.") % __appname__)
+        self.status_iou = QtWidgets.QLabel("")
+        self.status_iou.setStyleSheet("color: #00AA00; font-weight: bold;")
         self.status_right = QtWidgets.QLabel("")
         self.statusBar().addWidget(self.status_left, 1)
+        self.statusBar().addWidget(self.status_iou, 0)
         self.statusBar().addWidget(self.status_right, 0)
         self.statusBar().show()
 
@@ -1663,8 +1666,59 @@ class MainWindow(QtWidgets.QMainWindow):
             shape._ground_truth_annotation_text = f"GT{best_idx} ({best_iou:.2f})"
 
         self._refresh_label_items()
+        self._update_iou_statistics()
         self.canvas.update()
 
+    def _update_iou_statistics(self) -> None:
+        """Compute and display IoU statistics per class and overall."""
+        if not hasattr(self, "canvas") or not hasattr(self.canvas, "shapes"):
+            return
+        
+        if not hasattr(self, "status_iou"):
+            return
+
+        shapes: list[Shape] = list(self.canvas.shapes)
+        if not shapes:
+            self.status_iou.setText("")
+            return
+
+        # Collect IoU values by class
+        iou_by_class: dict[str, list[float]] = {}
+        all_ious: list[float] = []
+
+        for shape in shapes:
+            match_info = getattr(shape, "_ground_truth_match", None)
+            if match_info and "iou" in match_info:
+                iou_value = match_info["iou"]
+                label = shape.label if shape.label else "unlabeled"
+                
+                if label not in iou_by_class:
+                    iou_by_class[label] = []
+                iou_by_class[label].append(iou_value)
+                all_ious.append(iou_value)
+
+        if not all_ious:
+            self.status_iou.setText("")
+            return
+
+        # Compute overall average
+        overall_avg = sum(all_ious) / len(all_ious)
+
+        # Compute per-class averages
+        class_stats = []
+        for label in sorted(iou_by_class.keys()):
+            ious = iou_by_class[label]
+            avg_iou = sum(ious) / len(ious)
+            class_stats.append(f"{label}: {avg_iou:.2f}")
+
+        # Format the display text
+        if class_stats:
+            class_text = " | ".join(class_stats)
+            stats_text = f"IoU - Overall: {overall_avg:.2f} | {class_text}"
+        else:
+            stats_text = f"IoU - Overall: {overall_avg:.2f}"
+
+        self.status_iou.setText(stats_text)
 
     def loadFlags(self, flags):
         self.flag_widget.clear()  # type: ignore[union-attr]
