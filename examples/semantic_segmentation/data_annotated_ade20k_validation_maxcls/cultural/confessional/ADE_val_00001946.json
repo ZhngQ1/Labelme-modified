@@ -1,0 +1,249 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "confessional booth",
+      "points": [
+        [
+          5.0,
+          299.0
+        ],
+        [
+          299.0,
+          299.0
+        ],
+        [
+          322.0,
+          313.0
+        ],
+        [
+          874.0,
+          313.0
+        ],
+        [
+          906.0,
+          299.0
+        ],
+        [
+          1346.0,
+          308.0
+        ],
+        [
+          1359.0,
+          399.0
+        ],
+        [
+          1269.0,
+          526.0
+        ],
+        [
+          1296.0,
+          2043.0
+        ],
+        [
+          1291.0,
+          2048.0
+        ],
+        [
+          9.0,
+          2039.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "cross",
+      "points": [
+        [
+          580.0,
+          163.0
+        ],
+        [
+          580.0,
+          213.0
+        ],
+        [
+          539.0,
+          213.0
+        ],
+        [
+          539.0,
+          240.0
+        ],
+        [
+          584.0,
+          245.0
+        ],
+        [
+          584.0,
+          281.0
+        ],
+        [
+          588.0,
+          300.0
+        ],
+        [
+          624.0,
+          300.0
+        ],
+        [
+          630.0,
+          254.0
+        ],
+        [
+          671.0,
+          258.0
+        ],
+        [
+          671.0,
+          227.0
+        ],
+        [
+          662.0,
+          213.0
+        ],
+        [
+          621.0,
+          213.0
+        ],
+        [
+          630.0,
+          168.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "picture",
+      "points": [
+        [
+          521.0,
+          834.0
+        ],
+        [
+          526.0,
+          1083.0
+        ],
+        [
+          716.0,
+          1074.0
+        ],
+        [
+          707.0,
+          843.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "door",
+      "points": [
+        [
+          940.0,
+          1649.0
+        ],
+        [
+          296.0,
+          1652.0
+        ],
+        [
+          291.0,
+          1673.0
+        ],
+        [
+          294.0,
+          2035.0
+        ],
+        [
+          951.0,
+          2043.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "shelf",
+      "points": [
+        [
+          843.0,
+          1533.0
+        ],
+        [
+          897.0,
+          1525.0
+        ],
+        [
+          943.0,
+          1606.0
+        ],
+        [
+          938.0,
+          1641.0
+        ],
+        [
+          884.0,
+          1646.0
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "door",
+      "points": [
+        [
+          922.0,
+          1129.0
+        ],
+        [
+          822.0,
+          1129.0
+        ],
+        [
+          819.0,
+          1412.0
+        ],
+        [
+          935.0,
+          1452.0
+        ]
+      ],
+      "group_id": 7,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00001946.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1360,
+  "metadata": {
+    "annotation_subdir": "cultural/confessional",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/cultural/confessional",
+    "image_scene_tags": [
+      "indoor",
+      "cultural",
+      "confessional"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/c/confessional",
+      "filename": "sun_agxwtwpkrbdonphl.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "cultural",
+    "index_scene": "/confessional",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/cultural/confessional",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/cultural/confessional",
+    "max_classes_applied": 5
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "sign",
+      "points": [
+        [
+          539.0,
+          580.0
+        ],
+        [
+          539.0,
+          426.0
+        ],
+        [
+          922.0,
+          418.0
+        ],
+        [
+          930.0,
+          558.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "window",
+      "points": [
+        [
+          1039.0,
+          837.0
+        ],
+        [
+          1397.0,
+          827.0
+        ],
+        [
+          1400.0,
+          945.0
+        ],
+        [
+          1044.0,
+          952.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "window",
+      "points": [
+        [
+          982.0,
+          835.0
+        ],
+        [
+          980.0,
+          953.0
+        ],
+        [
+          931.0,
+          951.0
+        ],
+        [
+          933.0,
+          839.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "building",
+      "points": [
+        [
+          3.0,
+          3.0
+        ],
+        [
+          3.0,
+          1200.0
+        ],
+        [
+          1601.0,
+          1200.0
+        ],
+        [
+          1600.0,
+          4.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "tree",
+      "points": [
+        [
+          745.0,
+          71.0
+        ],
+        [
+          711.0,
+          154.0
+        ],
+        [
+          748.0,
+          198.0
+        ],
+        [
+          729.0,
+          231.0
+        ],
+        [
+          661.0,
+          250.0
+        ],
+        [
+          662.0,
+          286.0
+        ],
+        [
+          732.0,
+          338.0
+        ],
+        [
+          763.0,
+          390.0
+        ],
+        [
+          797.0,
+          397.0
+        ],
+        [
+          889.0,
+          299.0
+        ],
+        [
+          943.0,
+          348.0
+        ],
+        [
+          1003.0,
+          453.0
+        ],
+        [
+          1108.0,
+          565.0
+        ],
+        [
+          1252.0,
+          566.0
+        ],
+        [
+          1344.0,
+          548.0
+        ],
+        [
+          1491.0,
+          404.0
+        ],
+        [
+          1565.0,
+          404.0
+        ],
+        [
+          1597.0,
+          419.0
+        ],
+        [
+          1599.0,
+          1.0
+        ],
+        [
+          810.0,
+          3.0
+        ],
+        [
+          781.0,
+          48.0
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "brand name",
+      "points": [
+        [
+          161.0,
+          517.0
+        ],
+        [
+          520.0,
+          521.0
+        ],
+        [
+          520.0,
+          486.0
+        ],
+        [
+          161.0,
+          478.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "double door",
+      "points": [
+        [
+          98.0,
+          878.0
+        ],
+        [
+          425.0,
+          878.0
+        ],
+        [
+          428.0,
+          1199.0
+        ],
+        [
+          101.0,
+          1198.0
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "sign",
+      "points": [
+        [
+          665.0,
+          669.0
+        ],
+        [
+          668.0,
+          1054.0
+        ],
+        [
+          889.0,
+          1051.0
+        ],
+        [
+          882.0,
+          669.0
+        ]
+      ],
+      "group_id": 7,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "sign",
+      "points": [
+        [
+          324.0,
+          936.0
+        ],
+        [
+          325.0,
+          988.0
+        ],
+        [
+          367.0,
+          988.0
+        ],
+        [
+          364.0,
+          933.0
+        ]
+      ],
+      "group_id": 8,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "pole",
+      "points": [
+        [
+          734.0,
+          635.0
+        ],
+        [
+          748.0,
+          1197.0
+        ],
+        [
+          784.0,
+          1197.0
+        ],
+        [
+          763.0,
+          564.0
+        ],
+        [
+          729.0,
+          565.0
+        ]
+      ],
+      "group_id": 9,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "window",
+      "points": [
+        [
+          591.0,
+          334.0
+        ],
+        [
+          587.0,
+          3.0
+        ],
+        [
+          79.0,
+          3.0
+        ],
+        [
+          82.0,
+          325.0
+        ]
+      ],
+      "group_id": 10,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "bicycle",
+      "points": [
+        [
+          1493.0,
+          1196.0
+        ],
+        [
+          1506.0,
+          1144.0
+        ],
+        [
+          1565.0,
+          1111.0
+        ],
+        [
+          1598.0,
+          1111.0
+        ],
+        [
+          1591.0,
+          1192.0
+        ],
+        [
+          1596.0,
+          1192.0
+        ]
+      ],
+      "group_id": 11,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00001815.jpg",
+  "imageData": null,
+  "imageHeight": 1200,
+  "imageWidth": 1600,
+  "metadata": {
+    "annotation_subdir": "urban/street",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/urban/street",
+    "image_scene_tags": [
+      "outdoor",
+      "urban",
+      "street"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/s/street",
+      "filename": "labelme_lwwqnbjgwqteykp.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "urban",
+    "index_scene": "/street",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/urban/street",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/urban/street"
+  }
+}

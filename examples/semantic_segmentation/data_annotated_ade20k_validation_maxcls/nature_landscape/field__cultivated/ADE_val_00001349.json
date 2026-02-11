@@ -1,0 +1,436 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "sky",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          54.0
+        ],
+        [
+          35.0,
+          55.0
+        ],
+        [
+          66.0,
+          61.0
+        ],
+        [
+          102.0,
+          70.0
+        ],
+        [
+          129.0,
+          75.0
+        ],
+        [
+          138.0,
+          75.0
+        ],
+        [
+          169.0,
+          72.0
+        ],
+        [
+          212.0,
+          64.0
+        ],
+        [
+          240.0,
+          60.0
+        ],
+        [
+          256.0,
+          58.0
+        ],
+        [
+          255.0,
+          0.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "field",
+      "points": [
+        [
+          0.0,
+          222.0
+        ],
+        [
+          134.0,
+          77.0
+        ],
+        [
+          104.0,
+          70.0
+        ],
+        [
+          78.0,
+          64.0
+        ],
+        [
+          36.0,
+          55.0
+        ],
+        [
+          26.0,
+          54.0
+        ],
+        [
+          16.0,
+          50.0
+        ],
+        [
+          11.0,
+          50.0
+        ],
+        [
+          7.0,
+          51.0
+        ],
+        [
+          2.0,
+          49.0
+        ],
+        [
+          0.0,
+          50.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "field",
+      "points": [
+        [
+          36.0,
+          255.0
+        ],
+        [
+          35.0,
+          237.0
+        ],
+        [
+          47.0,
+          214.0
+        ],
+        [
+          52.0,
+          197.0
+        ],
+        [
+          75.0,
+          161.0
+        ],
+        [
+          90.0,
+          145.0
+        ],
+        [
+          104.0,
+          127.0
+        ],
+        [
+          111.0,
+          106.0
+        ],
+        [
+          126.0,
+          87.0
+        ],
+        [
+          134.0,
+          75.0
+        ],
+        [
+          140.0,
+          89.0
+        ],
+        [
+          166.0,
+          125.0
+        ],
+        [
+          185.0,
+          151.0
+        ],
+        [
+          197.0,
+          170.0
+        ],
+        [
+          206.0,
+          173.0
+        ],
+        [
+          210.0,
+          181.0
+        ],
+        [
+          227.0,
+          205.0
+        ],
+        [
+          232.0,
+          214.0
+        ],
+        [
+          247.0,
+          238.0
+        ],
+        [
+          255.0,
+          247.0
+        ],
+        [
+          256.0,
+          255.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "field",
+      "points": [
+        [
+          255.0,
+          199.0
+        ],
+        [
+          237.0,
+          181.0
+        ],
+        [
+          219.0,
+          163.0
+        ],
+        [
+          209.0,
+          145.0
+        ],
+        [
+          196.0,
+          129.0
+        ],
+        [
+          160.0,
+          99.0
+        ],
+        [
+          134.0,
+          75.0
+        ],
+        [
+          168.0,
+          70.0
+        ],
+        [
+          192.0,
+          68.0
+        ],
+        [
+          208.0,
+          64.0
+        ],
+        [
+          229.0,
+          62.0
+        ],
+        [
+          240.0,
+          58.0
+        ],
+        [
+          255.0,
+          57.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "dirt track",
+      "points": [
+        [
+          255.0,
+          209.0
+        ],
+        [
+          255.0,
+          200.0
+        ],
+        [
+          237.0,
+          181.0
+        ],
+        [
+          224.0,
+          168.0
+        ],
+        [
+          218.0,
+          162.0
+        ],
+        [
+          206.0,
+          141.0
+        ],
+        [
+          194.0,
+          127.0
+        ],
+        [
+          173.0,
+          110.0
+        ],
+        [
+          135.0,
+          75.0
+        ],
+        [
+          144.0,
+          95.0
+        ],
+        [
+          168.0,
+          128.0
+        ],
+        [
+          196.0,
+          169.0
+        ],
+        [
+          207.0,
+          175.0
+        ],
+        [
+          215.0,
+          190.0
+        ],
+        [
+          251.0,
+          245.0
+        ],
+        [
+          255.0,
+          249.0
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "dirt track",
+      "points": [
+        [
+          0.0,
+          255.0
+        ],
+        [
+          0.0,
+          222.0
+        ],
+        [
+          33.0,
+          185.0
+        ],
+        [
+          64.0,
+          150.0
+        ],
+        [
+          102.0,
+          112.0
+        ],
+        [
+          123.0,
+          90.0
+        ],
+        [
+          120.0,
+          96.0
+        ],
+        [
+          110.0,
+          108.0
+        ],
+        [
+          102.0,
+          130.0
+        ],
+        [
+          91.0,
+          143.0
+        ],
+        [
+          78.0,
+          159.0
+        ],
+        [
+          62.0,
+          181.0
+        ],
+        [
+          52.0,
+          195.0
+        ],
+        [
+          48.0,
+          208.0
+        ],
+        [
+          42.0,
+          223.0
+        ],
+        [
+          34.0,
+          238.0
+        ],
+        [
+          36.0,
+          255.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00001349.jpg",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256,
+  "metadata": {
+    "annotation_subdir": "nature_landscape/field__cultivated",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/nature_landscape/field__cultivated",
+    "image_scene_tags": [
+      "outdoor",
+      "nature landscape",
+      "field cultivated"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/f/field/cultivated",
+      "filename": "sun_axnoajtgwtwvkxoz.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "nature_landscape",
+    "index_scene": "/field/cultivated",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/nature_landscape/field__cultivated",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/nature_landscape/field__cultivated"
+  }
+}

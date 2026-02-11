@@ -1,0 +1,300 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ceiling",
+      "points": [
+        [
+          255.0,
+          21.0
+        ],
+        [
+          255.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          33.0
+        ],
+        [
+          33.0,
+          32.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "wall",
+      "points": [
+        [
+          255.0,
+          55.0
+        ],
+        [
+          255.0,
+          22.0
+        ],
+        [
+          32.0,
+          33.0
+        ],
+        [
+          34.0,
+          111.0
+        ],
+        [
+          60.0,
+          102.0
+        ],
+        [
+          255.0,
+          114.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "handrail",
+      "points": [
+        [
+          36.0,
+          90.0
+        ],
+        [
+          56.0,
+          91.0
+        ],
+        [
+          85.0,
+          85.0
+        ],
+        [
+          86.0,
+          105.0
+        ],
+        [
+          59.0,
+          112.0
+        ],
+        [
+          34.0,
+          111.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "wall",
+      "points": [
+        [
+          2.0,
+          103.0
+        ],
+        [
+          2.0,
+          33.0
+        ],
+        [
+          33.0,
+          33.0
+        ],
+        [
+          34.0,
+          110.0
+        ],
+        [
+          2.0,
+          109.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "points": [
+        [
+          2.0,
+          256.0
+        ],
+        [
+          2.0,
+          110.0
+        ],
+        [
+          34.0,
+          110.0
+        ],
+        [
+          61.0,
+          102.0
+        ],
+        [
+          255.0,
+          114.0
+        ],
+        [
+          255.0,
+          255.0
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "fluorescent tube",
+      "points": [
+        [
+          82.0,
+          15.0
+        ],
+        [
+          82.0,
+          11.0
+        ],
+        [
+          142.0,
+          8.0
+        ],
+        [
+          142.0,
+          11.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "fluorescent tube",
+      "points": [
+        [
+          36.0,
+          20.0
+        ],
+        [
+          36.0,
+          15.0
+        ],
+        [
+          2.0,
+          18.0
+        ],
+        [
+          0.0,
+          21.0
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "fluorescent tube",
+      "points": [
+        [
+          202.0,
+          8.0
+        ],
+        [
+          202.0,
+          4.0
+        ],
+        [
+          254.0,
+          1.0
+        ],
+        [
+          254.0,
+          4.0
+        ]
+      ],
+      "group_id": 7,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "fluorescent tube",
+      "points": [
+        [
+          224.0,
+          11.0
+        ],
+        [
+          224.0,
+          16.0
+        ],
+        [
+          256.0,
+          15.0
+        ],
+        [
+          255.0,
+          12.0
+        ]
+      ],
+      "group_id": 8,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "fluorescent tube",
+      "points": [
+        [
+          61.0,
+          21.0
+        ],
+        [
+          62.0,
+          25.0
+        ],
+        [
+          79.0,
+          24.0
+        ],
+        [
+          80.0,
+          21.0
+        ]
+      ],
+      "group_id": 9,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00000912.jpg",
+  "imageData": null,
+  "imageHeight": 256,
+  "imageWidth": 256,
+  "metadata": {
+    "annotation_subdir": "work_place/warehouse__indoor",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/work_place/warehouse__indoor",
+    "image_scene_tags": [
+      "indoor",
+      "work place",
+      "warehouse indoor"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/w/warehouse/indoor",
+      "filename": "sun_aebhsbijjdfmkwfc.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "work_place",
+    "index_scene": "/warehouse/indoor",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/work_place/warehouse__indoor",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/work_place/warehouse__indoor"
+  }
+}

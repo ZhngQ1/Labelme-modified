@@ -1,0 +1,308 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "wall",
+      "points": [
+        [
+          2.0,
+          315.0
+        ],
+        [
+          133.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "wall",
+      "points": [
+        [
+          184.0,
+          3.0
+        ],
+        [
+          260.0,
+          543.0
+        ],
+        [
+          251.0,
+          545.0
+        ],
+        [
+          88.0,
+          538.0
+        ],
+        [
+          87.0,
+          505.0
+        ],
+        [
+          2.0,
+          498.0
+        ],
+        [
+          0.0,
+          315.0
+        ],
+        [
+          133.0,
+          0.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "wall",
+      "points": [
+        [
+          396.0,
+          56.0
+        ],
+        [
+          395.0,
+          0.0
+        ],
+        [
+          185.0,
+          2.0
+        ],
+        [
+          261.0,
+          541.0
+        ],
+        [
+          272.0,
+          544.0
+        ],
+        [
+          283.0,
+          552.0
+        ],
+        [
+          386.0,
+          550.0
+        ],
+        [
+          391.0,
+          523.0
+        ],
+        [
+          382.0,
+          518.0
+        ],
+        [
+          397.0,
+          509.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "elevator",
+      "points": [
+        [
+          0.0,
+          599.0
+        ],
+        [
+          3.0,
+          495.0
+        ],
+        [
+          86.0,
+          505.0
+        ],
+        [
+          87.0,
+          534.0
+        ],
+        [
+          226.0,
+          541.0
+        ],
+        [
+          226.0,
+          521.0
+        ],
+        [
+          222.0,
+          505.0
+        ],
+        [
+          221.0,
+          486.0
+        ],
+        [
+          219.0,
+          467.0
+        ],
+        [
+          223.0,
+          460.0
+        ],
+        [
+          231.0,
+          463.0
+        ],
+        [
+          232.0,
+          480.0
+        ],
+        [
+          241.0,
+          487.0
+        ],
+        [
+          241.0,
+          497.0
+        ],
+        [
+          245.0,
+          506.0
+        ],
+        [
+          250.0,
+          540.0
+        ],
+        [
+          268.0,
+          543.0
+        ],
+        [
+          282.0,
+          552.0
+        ],
+        [
+          391.0,
+          550.0
+        ],
+        [
+          393.0,
+          522.0
+        ],
+        [
+          383.0,
+          514.0
+        ],
+        [
+          395.0,
+          508.0
+        ],
+        [
+          396.0,
+          598.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "door",
+      "points": [
+        [
+          148.0,
+          48.0
+        ],
+        [
+          185.0,
+          60.0
+        ],
+        [
+          185.0,
+          91.0
+        ],
+        [
+          143.0,
+          75.0
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "door",
+      "points": [
+        [
+          134.0,
+          161.0
+        ],
+        [
+          143.0,
+          103.0
+        ],
+        [
+          186.0,
+          120.0
+        ],
+        [
+          186.0,
+          177.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "door",
+      "points": [
+        [
+          122.0,
+          209.0
+        ],
+        [
+          193.0,
+          225.0
+        ],
+        [
+          194.0,
+          351.0
+        ],
+        [
+          100.0,
+          335.0
+        ]
+      ],
+      "group_id": 6,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00000340.jpg",
+  "imageData": null,
+  "imageHeight": 600,
+  "imageWidth": 399,
+  "metadata": {
+    "annotation_subdir": "work_place/elevator_shaft",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/work_place/elevator_shaft",
+    "image_scene_tags": [
+      "indoor",
+      "work place",
+      "elevator_shaft"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/e/elevator_shaft",
+      "filename": "sun_asuedipgaiykcgyv.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "work_place",
+    "index_scene": "/elevator_shaft",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/work_place/elevator_shaft",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/work_place/elevator_shaft"
+  }
+}

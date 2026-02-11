@@ -1,0 +1,233 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "wall",
+      "points": [
+        [
+          2.0,
+          360.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          399.0,
+          1.0
+        ],
+        [
+          399.0,
+          399.0
+        ],
+        [
+          163.0,
+          399.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "points": [
+        [
+          0.0,
+          399.0
+        ],
+        [
+          2.0,
+          360.0
+        ],
+        [
+          160.0,
+          399.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "easel",
+      "points": [
+        [
+          34.0,
+          388.0
+        ],
+        [
+          25.0,
+          209.0
+        ],
+        [
+          0.0,
+          213.0
+        ],
+        [
+          0.0,
+          190.0
+        ],
+        [
+          28.0,
+          187.0
+        ],
+        [
+          13.0,
+          1.0
+        ],
+        [
+          32.0,
+          1.0
+        ],
+        [
+          49.0,
+          186.0
+        ],
+        [
+          81.0,
+          182.0
+        ],
+        [
+          84.0,
+          205.0
+        ],
+        [
+          49.0,
+          210.0
+        ],
+        [
+          66.0,
+          375.0
+        ],
+        [
+          72.0,
+          372.0
+        ],
+        [
+          109.0,
+          395.0
+        ],
+        [
+          101.0,
+          399.0
+        ],
+        [
+          68.0,
+          382.0
+        ],
+        [
+          49.0,
+          388.0
+        ],
+        [
+          40.0,
+          398.0
+        ],
+        [
+          23.0,
+          399.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "drawing",
+      "points": [
+        [
+          101.0,
+          72.0
+        ],
+        [
+          2.0,
+          73.0
+        ],
+        [
+          2.0,
+          190.0
+        ],
+        [
+          111.0,
+          182.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "drawing",
+      "points": [
+        [
+          129.0,
+          31.0
+        ],
+        [
+          337.0,
+          16.0
+        ],
+        [
+          337.0,
+          201.0
+        ],
+        [
+          129.0,
+          192.0
+        ]
+      ],
+      "group_id": 5,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "picture",
+      "points": [
+        [
+          290.0,
+          285.0
+        ],
+        [
+          268.0,
+          300.0
+        ],
+        [
+          325.0,
+          308.0
+        ],
+        [
+          346.0,
+          295.0
+        ]
+      ],
+      "group_id": 10,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00000036.jpg",
+  "imageData": null,
+  "imageHeight": 400,
+  "imageWidth": 400,
+  "metadata": {
+    "annotation_subdir": "cultural/art_school",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/cultural/art_school",
+    "image_scene_tags": [
+      "indoor",
+      "cultural",
+      "art_school"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/a/art_school",
+      "filename": "sun_aialgshynfanqmwx.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "cultural",
+    "index_scene": "/art_school",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/cultural/art_school",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/cultural/art_school",
+    "max_classes_applied": 5
+  }
+}

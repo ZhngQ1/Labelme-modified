@@ -1,0 +1,268 @@
+{
+  "version": "4.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "ceiling",
+      "points": [
+        [
+          113.0,
+          5.0
+        ],
+        [
+          110.0,
+          0.0
+        ],
+        [
+          224.0,
+          0.0
+        ],
+        [
+          219.0,
+          4.0
+        ]
+      ],
+      "group_id": 0,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "shelves",
+      "points": [
+        [
+          0.0,
+          211.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          109.0,
+          0.0
+        ],
+        [
+          108.0,
+          16.0
+        ],
+        [
+          122.0,
+          16.0
+        ],
+        [
+          122.0,
+          30.0
+        ],
+        [
+          126.0,
+          33.0
+        ],
+        [
+          131.0,
+          32.0
+        ],
+        [
+          131.0,
+          39.0
+        ],
+        [
+          142.0,
+          49.0
+        ],
+        [
+          146.0,
+          58.0
+        ],
+        [
+          147.0,
+          96.0
+        ],
+        [
+          65.0,
+          210.0
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "wall",
+      "points": [
+        [
+          154.0,
+          95.0
+        ],
+        [
+          146.0,
+          97.0
+        ],
+        [
+          146.0,
+          56.0
+        ],
+        [
+          139.0,
+          45.0
+        ],
+        [
+          130.0,
+          39.0
+        ],
+        [
+          133.0,
+          31.0
+        ],
+        [
+          125.0,
+          32.0
+        ],
+        [
+          123.0,
+          30.0
+        ],
+        [
+          121.0,
+          15.0
+        ],
+        [
+          108.0,
+          16.0
+        ],
+        [
+          110.0,
+          3.0
+        ],
+        [
+          112.0,
+          5.0
+        ],
+        [
+          220.0,
+          4.0
+        ],
+        [
+          211.0,
+          19.0
+        ],
+        [
+          196.0,
+          20.0
+        ],
+        [
+          191.0,
+          60.0
+        ],
+        [
+          184.0,
+          62.0
+        ],
+        [
+          183.0,
+          98.0
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "shelves",
+      "points": [
+        [
+          240.0,
+          210.0
+        ],
+        [
+          182.0,
+          211.0
+        ],
+        [
+          183.0,
+          98.0
+        ],
+        [
+          184.0,
+          63.0
+        ],
+        [
+          192.0,
+          60.0
+        ],
+        [
+          195.0,
+          19.0
+        ],
+        [
+          211.0,
+          18.0
+        ],
+        [
+          225.0,
+          0.0
+        ],
+        [
+          240.0,
+          0.0
+        ]
+      ],
+      "group_id": 3,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "points": [
+        [
+          107.0,
+          211.0
+        ],
+        [
+          65.0,
+          211.0
+        ],
+        [
+          146.0,
+          97.0
+        ],
+        [
+          155.0,
+          95.0
+        ],
+        [
+          184.0,
+          96.0
+        ],
+        [
+          181.0,
+          210.0
+        ]
+      ],
+      "group_id": 4,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "ADE_val_00001957.jpg",
+  "imageData": null,
+  "imageHeight": 211,
+  "imageWidth": 240,
+  "metadata": {
+    "annotation_subdir": "shopping_and_dining/hardware_store",
+    "image_folder": "ADE20K_2021_17_01/images/ADE/validation/shopping_and_dining/hardware_store",
+    "image_scene_tags": [
+      "indoor",
+      "shopping and dining",
+      "hardware_store"
+    ],
+    "image_source": {
+      "folder": "static_sun_database/h/hardware_store",
+      "filename": "sun_aaatfpyrlivivekv.jpg",
+      "origin": "Downloaded from Google search. Image might be subject to copyright. Use only for non-commercial research and educational purposes."
+    },
+    "dataset_split": "shopping_and_dining",
+    "index_scene": "/hardware_store",
+    "index_folder": "ADE20K_2021_17_01/images/ADE/validation/shopping_and_dining/hardware_store",
+    "image_subdirectory": "ADE20K_2021_17_01/images/ADE/validation/shopping_and_dining/hardware_store"
+  }
+}

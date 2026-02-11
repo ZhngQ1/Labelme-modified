@@ -1484,6 +1484,7 @@ class MainWindow(QtWidgets.QMainWindow):
         shape.PEN_WIDTH = 3
 
     def _load_ground_truth_overlay(self, *paths: str | None) -> None:
+        import re
         candidate_paths: list[str] = []
         for path in paths:
             if not path:
@@ -1491,6 +1492,18 @@ class MainWindow(QtWidgets.QMainWindow):
             base, _ = osp.splitext(path)
             if not base or base.endswith("_gt"):
                 continue
+            
+            # Check if this is a COI-specific error file: xxx_coi-yyy_iouZZZ
+            # If so, look for xxx_coi-yyy_gt.json first
+            # Use _iou\d+$ to find the IoU suffix and remove it
+            coi_match = re.search(r'(_coi-.+)_iou\d+$', base)
+            if coi_match:
+                coi_base = base[:base.rfind('_iou')]
+                coi_gt = f"{coi_base}_gt{LabelFile.suffix}"
+                if coi_gt not in candidate_paths:
+                    candidate_paths.append(coi_gt)
+            
+            # Also add the standard GT path as fallback
             candidate = f"{base}_gt{LabelFile.suffix}"
             if candidate not in candidate_paths:
                 candidate_paths.append(candidate)
@@ -1670,7 +1683,15 @@ class MainWindow(QtWidgets.QMainWindow):
         self.canvas.update()
 
     def _update_iou_statistics(self) -> None:
-        """Compute and display IoU statistics per class and overall."""
+        """Compute and display IoU statistics.
+        
+        Shows: Shapes count and average IoU.
+        IoU = sum(matched_ious) / max(n_shapes, n_gt)
+        
+        This penalizes both:
+        - Missed instances (n_shapes < n_gt): fewer matches, lower sum
+        - Over-segmentation (n_shapes > n_gt): larger denominator
+        """
         if not hasattr(self, "canvas") or not hasattr(self.canvas, "shapes"):
             return
         
@@ -1678,45 +1699,37 @@ class MainWindow(QtWidgets.QMainWindow):
             return
 
         shapes: list[Shape] = list(self.canvas.shapes)
-        if not shapes:
+        n_shapes = len(shapes)
+        n_gt = len(self._ground_truth_shapes) if hasattr(self, "_ground_truth_shapes") else 0
+        
+        # If no GT loaded, show nothing
+        if n_gt == 0:
             self.status_iou.setText("")
             return
+        
+        # If no shapes, show zero
+        if n_shapes == 0:
+            self.status_iou.setText(f"Shapes: 0/{n_gt} | IoU: 0.00")
+            return
 
-        # Collect IoU values by class
-        iou_by_class: dict[str, list[float]] = {}
+        # Collect IoU values for matched shapes
         all_ious: list[float] = []
 
         for shape in shapes:
             match_info = getattr(shape, "_ground_truth_match", None)
             if match_info and "iou" in match_info:
                 iou_value = match_info["iou"]
-                label = shape.label if shape.label else "unlabeled"
-                
-                if label not in iou_by_class:
-                    iou_by_class[label] = []
-                iou_by_class[label].append(iou_value)
                 all_ious.append(iou_value)
 
-        if not all_ious:
-            self.status_iou.setText("")
-            return
-
-        # Compute overall average
-        overall_avg = sum(all_ious) / len(all_ious)
-
-        # Compute per-class averages
-        class_stats = []
-        for label in sorted(iou_by_class.keys()):
-            ious = iou_by_class[label]
-            avg_iou = sum(ious) / len(ious)
-            class_stats.append(f"{label}: {avg_iou:.2f}")
+        # Compute average IoU
+        # Use max(n_shapes, n_gt) as denominator to penalize both
+        # missed instances and over-segmentation
+        iou_sum = sum(all_ious) if all_ious else 0.0
+        denominator = max(n_shapes, n_gt)
+        avg_iou = iou_sum / denominator if denominator > 0 else 0.0
 
         # Format the display text
-        if class_stats:
-            class_text = " | ".join(class_stats)
-            stats_text = f"IoU - Overall: {overall_avg:.2f} | {class_text}"
-        else:
-            stats_text = f"IoU - Overall: {overall_avg:.2f}"
+        stats_text = f"Shapes: {n_shapes}/{n_gt} | IoU: {avg_iou:.2f}"
 
         self.status_iou.setText(stats_text)
 

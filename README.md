@@ -17,9 +17,11 @@
   <a href="#installation"><b>Installation</b></a>
   | <a href="#usage"><b>Usage</b></a>
   | <a href="#examples"><b>Examples</b></a>
-  <!-- | <a href="https://github.com/wkentaro/labelme/discussions"><b>Community</b></a> -->
-  <!-- | <a href="https://www.youtube.com/playlist?list=PLI6LvFw0iflh3o33YYnVIfOpaO0hc5Dzw"><b>Youtube FAQ</b></a> -->
+  | <a href="MODIFICATIONS.md"><b>本分支修改说明 (Custom modifications)</b></a>
 </div>
+
+> **Fork 说明**：本仓库基于 [wkentaro/labelme](https://github.com/wkentaro/labelme) **v5.9.1**，在原有功能上增加了 **Ground Truth 叠加** 与 **IoU 实时统计**（状态栏与 label 列表中的 GT 匹配显示），用于 instance segmentation 错误标注与 pairwise 评估。  
+> 与官方 labelme 的差异与使用方式见 **[MODIFICATIONS.md](MODIFICATIONS.md)**。
 
 <br/>
 
